@@ -1,0 +1,6 @@
+Player = Bruh D / Score = 120
+Player = bembem X / Score = 100
+Player = Brus P / Score = 200
+Player = Joe Ibuki / Score = 120
+Player = Matt Perl / Score = 100
+total of all scores = 640
